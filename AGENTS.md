@@ -29,7 +29,7 @@ Internal editorial portal for invest.ao: a browser-only Next.js client of the in
 ## Working rules
 
 - This repository is public. Never commit a secret or a real environment value. Only the two `NEXT_PUBLIC_*` names in [docs/configuration.md](docs/configuration.md) belong to the application.
-- The backend (`kivala-studio/investao-functions`) and the iOS app are the source of truth. Schema, policies and RPCs are changed there, never worked around here. When this code disagrees with them, record it under "Divergences from the backend" in [docs/backend-contract.md](docs/backend-contract.md).
+- The backend (`ponto-ao/investao-functions`) and the iOS app are the source of truth. Schema, policies and RPCs are changed there, never worked around here. When this code disagrees with them, record it under "Divergences from the backend" in [docs/backend-contract.md](docs/backend-contract.md).
 - Article writes go through the backend RPCs. Do not add direct table writes to `news_articles` or its relation tables.
 - Keep `src/lib/markdown.ts` and `src/lib/periods.ts` in step with their tests and with [docs/authoring.md](docs/authoring.md).
 - Before handing work over, run what CI runs: `npm test && npm run lint && npm run typecheck && npm run build`.

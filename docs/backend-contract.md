@@ -1,6 +1,6 @@
 # Backend contract
 
-The portal talks to one Supabase project. Its schema, policies, RPCs and Edge Functions are defined in `kivala-studio/investao-functions`; this repository contains none of them. Backend paths below are relative to that repository and were read at `b92cfae`.
+The portal talks to one Supabase project. Its schema, policies, RPCs and Edge Functions are defined in `ponto-ao/investao-functions`; this repository contains none of them. Backend paths below are relative to that repository and were read at `b92cfae`.
 
 The backend is the source of truth. Where this portal disagrees with it, the backend is right; see [Divergences](#divergences-from-the-backend).
 
