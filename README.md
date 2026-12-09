@@ -52,7 +52,7 @@ Create `.env.local` (ignored by `.gitignore`) with the two variables in [docs/co
 npm run dev
 ```
 
-The portal needs a Supabase project that has the invest.ao backend migrations applied (repository `kivala-studio/investao-functions`). See [docs/backend-contract.md](docs/backend-contract.md).
+The portal needs a Supabase project that has the invest.ao backend migrations applied (repository `ponto-ao/investao-functions`). See [docs/backend-contract.md](docs/backend-contract.md).
 
 ## Commands
 

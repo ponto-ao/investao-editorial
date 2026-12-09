@@ -2,7 +2,7 @@
 
 Verified against commit `4a67bb28573f5e1a10ac593b9949cc6b86e53cf2` on 2026-11-22.
 
-Cross-repository facts were checked against the backend `kivala-studio/investao-functions` at `b92cfae`, the iOS app at `cb085c5` and the website at `521af17`. Backend paths are written as `backend: supabase/...`, iOS paths as `ios: Invest.AO/...`, website paths as `web: src/...`. Every other path is relative to this repository.
+Cross-repository facts were checked against the backend `ponto-ao/investao-functions` at `b92cfae`, the iOS app at `cb085c5` and the website at `521af17`. Backend paths are written as `backend: supabase/...`, iOS paths as `ios: Invest.AO/...`, website paths as `web: src/...`. Every other path is relative to this repository.
 
 | Document | Covers |
 | --- | --- |
